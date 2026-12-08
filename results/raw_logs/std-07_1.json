@@ -1,0 +1,22 @@
+{
+  "question_id": "std-07",
+  "question": "PostgreSQL 默认的索引类型是什么？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "PostgreSQL 索引优化实战",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 7,
+      "document_title": "PostgreSQL 索引优化实战",
+      "chunk_id": 18,
+      "snippet": "B-tree 索引是 PostgreSQL 默认索引类型，适用于等值查询和范围查询。对于 LIKE 前缀匹配，可使用 pg_trgm 扩展的 GIN 索引。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《PostgreSQL 索引优化实战》中的相关内容：B-tree 索引是 PostgreSQL 默认索引类型，适用于等值查询和范围查询。对于 LIKE 前缀匹配，可使用 pg_trgm 扩展的 GIN 索引。",
+  "elapsed_ms": 150,
+  "error": ""
+}

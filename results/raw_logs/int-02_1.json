@@ -1,0 +1,15 @@
+{
+  "question_id": "int-02",
+  "question": "Spring Boot 自动配置和 Vue 3 响应式原理有什么区别？",
+  "category": "no_answer_interfere",
+  "run_index": 1,
+  "expected_answer_type": "not_found",
+  "expected_source_doc": "",
+  "http_status": 200,
+  "answer_type": "not_found",
+  "generator": "mock",
+  "sources": [],
+  "answer": "课程资料中未找到与该问题相关的内容，请换个问法或先补充相关资料。",
+  "elapsed_ms": 148,
+  "error": ""
+}

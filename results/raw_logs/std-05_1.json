@@ -1,0 +1,22 @@
+{
+  "question_id": "std-05",
+  "question": "哪个注解触发自动配置流程？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "Spring Boot 自动配置原理",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 5,
+      "document_title": "Spring Boot 自动配置原理",
+      "chunk_id": 13,
+      "snippet": "@EnableAutoConfiguration 注解触发自动配置流程，SpringFactoriesLoader 从 META-INF/spring.factories 中读取候选配置类。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《Spring Boot 自动配置原理》中的相关内容：@EnableAutoConfiguration 注解触发自动配置流程，SpringFactoriesLoader 从 META-INF/spring.factories 中读取候选配置类。",
+  "elapsed_ms": 133,
+  "error": ""
+}

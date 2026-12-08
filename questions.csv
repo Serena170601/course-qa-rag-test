@@ -1,0 +1,30 @@
+question_id,question,category,expected_answer_type,expected_source_doc,repeat_times,notes
+std-01,软件需求规格说明书的作用是什么？,answerable_std,ai,软件开发需求规格说明书模板,1,取自SRS模板首段“文档目的”；措辞贴近原文；预期能定位到该文档
+std-02,Spring Boot 的自动配置机制通过哪个模块实现？,answerable_std,ai,SpringBoot 技术方案设计指南,1,取自该文档chunk1原文；含专有名词与完整动宾结构
+std-03,Git Flow 工作流包含哪几种分支类型？,answerable_std,ai,Git 工作流规范,1,取自Git工作流chunk0原文；问题几乎复述原文
+std-04,资料上传需要校验文件格式与大小吗？,answerable_std,ai,项目验收标准与测试规范,1,取自验收标准AC-02原文；预期ai但相似度校准约0.67接近阈值
+std-05,哪个注解触发自动配置流程？,answerable_std,ai,Spring Boot 自动配置原理,1,取自自动配置原理chunk0原文；主体与谓语都保留
+std-06,Thymeleaf 使用什么模板语法？,answerable_std,ai,Thymeleaf 模板引擎入门,1,取自Thymeleaf文档chunk0原文
+std-07,PostgreSQL 默认的索引类型是什么？,answerable_std,ai,PostgreSQL 索引优化实战,1,取自索引文档chunk0原文；相似度校准约0.69
+std-08,如何防御 SQL 注入？,answerable_std,ai,SQL 注入防护与安全实践,1,取自SQL注入文档chunk0原文；问法为简短疑问句
+std-09,EXPLAIN ANALYZE 命令的作用是什么？,answerable_std,ai,PostgreSQL 索引优化实战,1,取自索引文档chunk1原文；英文命令词命中
+std-10,自定义 starter 需要编写哪些内容？,answerable_std,ai,Spring Boot 自动配置原理,1,取自自动配置原理chunk2原文；含starter英文词
+bd-01,MyBatis 中 #{} 和 ${} 有什么区别？,answerable_boundary,ai,SQL 注入防护与安全实践,3,资料chunk21与chunk22分别讲#{}参数化与${}原样拼接；相似度0.6883过线但关键词仅命中mybatis一个（#{}/${}被分词丢弃）预期被第二道闸误杀
+bd-02,自动配置类在什么条件下才会生效？,answerable_boundary,ai,Spring Boot 自动配置原理,3,口语化改写chunk1“条件化注解控制配置类是否生效”；相似度0.6471低于阈值0.65约0.003
+bd-03,Spring Boot 内嵌的 Web 容器有哪些？,answerable_boundary,ai,SpringBoot 技术方案设计指南,3,改写chunk0“内嵌Tomcat/Jetty”；相似度0.6313低于阈值；资料明确有答案
+bd-04,网页模板不启后端也能直接打开看，靠的是什么？,answerable_boundary,ai,Thymeleaf 模板引擎入门,3,去术语换口语改写“自然模板可直接在浏览器打开预览”；相似度0.6581刚过阈值
+bd-05,索引里把查询字段都放进去有什么好处？,answerable_boundary,ai,PostgreSQL 索引优化实战,3,口语化改写“覆盖索引避免回表”；相似度0.673过线；关键词命中3个
+bd-06,分支开发完怎么合回主干前先让人看代码？,answerable_boundary,ai,Git 工作流规范,3,口语化改写Pull Request代码审查机制；相似度0.6334低于阈值；资料有依据
+bd-07,怎样防止 SQL 语句被恶意拼接篡改？,answerable_boundary,ai,SQL 注入防护与安全实践,3,同义替换改写“SQL注入/参数化查询”；相似度0.6773过线；关键词命中5个
+na-01,如何用 Python 写爬虫？,no_answer_std,not_found,,1,与8份课程资料完全无关；资料无任何爬虫内容
+na-02,怎样做红烧肉？,no_answer_std,not_found,,1,生活类话题；用于验证系统不硬答
+na-03,如何备考英语六级？,no_answer_std,not_found,,1,学习类但与课程资料主题无关
+na-04,怎样申请出国留学？,no_answer_std,not_found,,1,流程类话题；资料无依据
+na-05,如何训练一个图像识别模型？,no_answer_std,not_found,,1,AI话题但与课程资料（Java Web/数据库/软工）无交集
+int-01,PostgreSQL 的 B-tree 索引在 MySQL 中怎么用？,no_answer_interfere,not_found,,2,与索引文档主题相近；资料只讲PostgreSQL并未讲MySQL用法；预期not_found用于验证不误答
+int-02,Spring Boot 自动配置和 Vue 3 响应式原理有什么区别？,no_answer_interfere,not_found,,2,资料只讲Spring Boot自动配置；Vue3响应式无依据；主题相近易误判
+int-03,Thymeleaf 和 JSP 哪个性能更好？,no_answer_interfere,not_found,,2,资料只讲Thymeleaf自然模板；没有JSP性能对比；预期not_found
+int-04,SQL 注入能不能只靠前端正则校验彻底防住？,no_answer_interfere,not_found,,2,资料讲参数化查询与#{}；未讨论前端正则校验能否彻底防御；相似度0.6475接近阈值
+deg-01,Git Flow 有哪几种分支？,degraded,ai,Git 工作流规范,1,可答问题；正常路径预期ai；故障注入时用于验证降级为keyword
+deg-02,SQL 注入怎么防？,degraded,ai,SQL 注入防护与安全实践,1,可答问题；正常路径预期ai；故障注入时用于验证降级为keyword
+deg-03,PostgreSQL 默认索引类型是什么？,degraded,ai,PostgreSQL 索引优化实战,1,可答问题；正常路径预期ai；故障注入时用于验证降级为keyword

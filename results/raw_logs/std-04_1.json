@@ -1,0 +1,22 @@
+{
+  "question_id": "std-04",
+  "question": "资料上传需要校验文件格式与大小吗？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "项目验收标准与测试规范",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 4,
+      "document_title": "项目验收标准与测试规范",
+      "chunk_id": 11,
+      "snippet": "AC-01：登录成功后根据角色跳转对应首页。AC-02：资料上传需校验文件格式与大小（≤20MB）。AC-03：问答接口响应时间 ≤5 秒。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《项目验收标准与测试规范》中的相关内容：AC-01：登录成功后根据角色跳转对应首页。AC-02：资料上传需校验文件格式与大小（≤20MB）。AC-03：问答接口响应时间 ≤5 秒。",
+  "elapsed_ms": 121,
+  "error": ""
+}

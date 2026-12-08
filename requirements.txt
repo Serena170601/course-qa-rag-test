@@ -1,0 +1,2 @@
+# probe_rag.py 仅使用 Python 标准库；故障注入需要 pytest
+pytest>=8.0,<9.0

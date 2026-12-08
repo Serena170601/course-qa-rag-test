@@ -1,0 +1,15 @@
+{
+  "question_id": "na-04",
+  "question": "怎样申请出国留学？",
+  "category": "no_answer_std",
+  "run_index": 1,
+  "expected_answer_type": "not_found",
+  "expected_source_doc": "",
+  "http_status": 500,
+  "answer_type": null,
+  "generator": null,
+  "sources": [],
+  "answer": "",
+  "elapsed_ms": 187,
+  "error": "HTTP 500: 服务异常，请稍后重试"
+}

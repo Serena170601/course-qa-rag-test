@@ -1,0 +1,15 @@
+{
+  "question_id": "bd-02",
+  "question": "自动配置类在什么条件下才会生效？",
+  "category": "answerable_boundary",
+  "run_index": 2,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "Spring Boot 自动配置原理",
+  "http_status": 200,
+  "answer_type": "not_found",
+  "generator": "mock",
+  "sources": [],
+  "answer": "课程资料中未找到与该问题相关的内容，请换个问法或先补充相关资料。",
+  "elapsed_ms": 182,
+  "error": ""
+}

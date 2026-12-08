@@ -1,0 +1,15 @@
+{
+  "question_id": "bd-01",
+  "question": "MyBatis 中 #{} 和 ${} 有什么区别？",
+  "category": "answerable_boundary",
+  "run_index": 2,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "SQL 注入防护与安全实践",
+  "http_status": 200,
+  "answer_type": "not_found",
+  "generator": "mock",
+  "sources": [],
+  "answer": "课程资料中未找到与该问题相关的内容，请换个问法或先补充相关资料。",
+  "elapsed_ms": 130,
+  "error": ""
+}

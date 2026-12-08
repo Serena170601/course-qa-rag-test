@@ -1,0 +1,15 @@
+{
+  "question_id": "bd-03",
+  "question": "Spring Boot 内嵌的 Web 容器有哪些？",
+  "category": "answerable_boundary",
+  "run_index": 3,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "SpringBoot 技术方案设计指南",
+  "http_status": 200,
+  "answer_type": "not_found",
+  "generator": "mock",
+  "sources": [],
+  "answer": "课程资料中未找到与该问题相关的内容，请换个问法或先补充相关资料。",
+  "elapsed_ms": 121,
+  "error": ""
+}

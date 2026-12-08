@@ -1,0 +1,22 @@
+{
+  "question_id": "bd-04",
+  "question": "网页模板不启后端也能直接打开看，靠的是什么？",
+  "category": "answerable_boundary",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "Thymeleaf 模板引擎入门",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 6,
+      "document_title": "Thymeleaf 模板引擎入门",
+      "chunk_id": 16,
+      "snippet": "Thymeleaf 是服务端模板引擎，使用自然模板语法（th:* 属性），模板文件可直接在浏览器打开预览，无需后端支持。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《Thymeleaf 模板引擎入门》中的相关内容：Thymeleaf 是服务端模板引擎，使用自然模板语法（th:* 属性），模板文件可直接在浏览器打开预览，无需后端支持。",
+  "elapsed_ms": 160,
+  "error": ""
+}

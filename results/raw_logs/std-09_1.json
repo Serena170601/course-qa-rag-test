@@ -1,0 +1,22 @@
+{
+  "question_id": "std-09",
+  "question": "EXPLAIN ANALYZE 命令的作用是什么？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "PostgreSQL 索引优化实战",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 7,
+      "document_title": "PostgreSQL 索引优化实战",
+      "chunk_id": 19,
+      "snippet": "EXPLAIN ANALYZE 命令可查看查询执行计划，识别全表扫描、索引未命中、排序落盘等性能问题。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《PostgreSQL 索引优化实战》中的相关内容：EXPLAIN ANALYZE 命令可查看查询执行计划，识别全表扫描、索引未命中、排序落盘等性能问题。",
+  "elapsed_ms": 124,
+  "error": ""
+}

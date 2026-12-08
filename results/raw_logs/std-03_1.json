@@ -1,0 +1,22 @@
+{
+  "question_id": "std-03",
+  "question": "Git Flow 工作流包含哪几种分支类型？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "Git 工作流规范",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 3,
+      "document_title": "Git 工作流规范",
+      "chunk_id": 8,
+      "snippet": "Git Flow 工作流定义了 master、develop、feature、release、hotfix 五种分支类型，适合有计划发布周期的中大型项目。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《Git 工作流规范》中的相关内容：Git Flow 工作流定义了 master、develop、feature、release、hotfix 五种分支类型，适合有计划发布周期的中大型项目。",
+  "elapsed_ms": 115,
+  "error": ""
+}

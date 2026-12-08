@@ -1,0 +1,22 @@
+{
+  "question_id": "std-08",
+  "question": "如何防御 SQL 注入？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "SQL 注入防护与安全实践",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 8,
+      "document_title": "SQL 注入防护与安全实践",
+      "chunk_id": 21,
+      "snippet": "SQL 注入攻击通过构造恶意输入拼接进 SQL 语句，导致数据泄露、篡改或删除。防御手段是使用参数化查询（PreparedStatement / MyBatis #{}）。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《SQL 注入防护与安全实践》中的相关内容：SQL 注入攻击通过构造恶意输入拼接进 SQL 语句，导致数据泄露、篡改或删除。防御手段是使用参数化查询（PreparedStatement / MyBatis #{}）。",
+  "elapsed_ms": 120,
+  "error": ""
+}

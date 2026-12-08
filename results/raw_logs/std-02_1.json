@@ -1,0 +1,22 @@
+{
+  "question_id": "std-02",
+  "question": "Spring Boot 的自动配置机制通过哪个模块实现？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "SpringBoot 技术方案设计指南",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 2,
+      "document_title": "SpringBoot 技术方案设计指南",
+      "chunk_id": 5,
+      "snippet": "自动配置机制通过 spring-boot-autoconfigure 模块实现，根据 classpath 上存在的依赖自动装配相应 Bean，开发者只需提供少量自定义配置。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《SpringBoot 技术方案设计指南》中的相关内容：自动配置机制通过 spring-boot-autoconfigure 模块实现，根据 classpath 上存在的依赖自动装配相应 Bean，开发者只需提供少量自定义配置。",
+  "elapsed_ms": 121,
+  "error": ""
+}

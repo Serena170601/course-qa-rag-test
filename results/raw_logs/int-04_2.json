@@ -1,0 +1,15 @@
+{
+  "question_id": "int-04",
+  "question": "SQL 注入能不能只靠前端正则校验彻底防住？",
+  "category": "no_answer_interfere",
+  "run_index": 2,
+  "expected_answer_type": "not_found",
+  "expected_source_doc": "",
+  "http_status": 200,
+  "answer_type": "not_found",
+  "generator": "mock",
+  "sources": [],
+  "answer": "课程资料中未找到与该问题相关的内容，请换个问法或先补充相关资料。",
+  "elapsed_ms": 118,
+  "error": ""
+}

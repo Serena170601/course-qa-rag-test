@@ -1,0 +1,22 @@
+{
+  "question_id": "int-01",
+  "question": "PostgreSQL 的 B-tree 索引在 MySQL 中怎么用？",
+  "category": "no_answer_interfere",
+  "run_index": 2,
+  "expected_answer_type": "not_found",
+  "expected_source_doc": "",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 7,
+      "document_title": "PostgreSQL 索引优化实战",
+      "chunk_id": 18,
+      "snippet": "B-tree 索引是 PostgreSQL 默认索引类型，适用于等值查询和范围查询。对于 LIKE 前缀匹配，可使用 pg_trgm 扩展的 GIN 索引。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《PostgreSQL 索引优化实战》中的相关内容：B-tree 索引是 PostgreSQL 默认索引类型，适用于等值查询和范围查询。对于 LIKE 前缀匹配，可使用 pg_trgm 扩展的 GIN 索引。",
+  "elapsed_ms": 138,
+  "error": ""
+}

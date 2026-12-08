@@ -1,0 +1,22 @@
+{
+  "question_id": "std-10",
+  "question": "自定义 starter 需要编写哪些内容？",
+  "category": "answerable_std",
+  "run_index": 1,
+  "expected_answer_type": "ai",
+  "expected_source_doc": "Spring Boot 自动配置原理",
+  "http_status": 200,
+  "answer_type": "ai",
+  "generator": "mock",
+  "sources": [
+    {
+      "document_id": 5,
+      "document_title": "Spring Boot 自动配置原理",
+      "chunk_id": 15,
+      "snippet": "自定义 starter 需要编写自动配置类（标注 @Configuration + 条件注解）、spring.factories 注册文件、以及对应的配置属性类。"
+    }
+  ],
+  "answer": "（本地模拟生成，未调用真实大模型）根据《Spring Boot 自动配置原理》中的相关内容：自定义 starter 需要编写自动配置类（标注 @Configuration + 条件注解）、spring.factories 注册文件、以及对应的配置属性类。",
+  "elapsed_ms": 133,
+  "error": ""
+}

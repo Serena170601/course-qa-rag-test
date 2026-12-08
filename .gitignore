@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 本仓库运行故障注入时解压出来的 SUT（体积大、含真实 .env）
+sut/runtime/
+sut/*.log
+
+# 本地环境变量
+.env
+*.local
+
+# 故障注入运行时日志
+fault_injection/*.log

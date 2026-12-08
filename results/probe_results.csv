@@ -1,0 +1,48 @@
+﻿question_id,run_index,http_status,answer_type,generator,sources,elapsed_ms,error,expected_answer_type,source_hit
+std-01,1,200,ai,mock,软件开发需求规格说明书模板,262,,ai,yes
+std-02,1,200,ai,mock,SpringBoot 技术方案设计指南,121,,ai,yes
+std-03,1,200,ai,mock,Git 工作流规范,115,,ai,yes
+std-04,1,200,ai,mock,项目验收标准与测试规范,121,,ai,yes
+std-05,1,200,ai,mock,Spring Boot 自动配置原理,133,,ai,yes
+std-06,1,200,ai,mock,Thymeleaf 模板引擎入门,226,,ai,yes
+std-07,1,200,ai,mock,PostgreSQL 索引优化实战,150,,ai,yes
+std-08,1,200,ai,mock,SQL 注入防护与安全实践,120,,ai,yes
+std-09,1,200,ai,mock,PostgreSQL 索引优化实战,124,,ai,yes
+std-10,1,200,ai,mock,Spring Boot 自动配置原理,133,,ai,yes
+bd-01,1,200,not_found,mock,,164,,ai,no
+bd-01,2,200,not_found,mock,,130,,ai,no
+bd-01,3,200,not_found,mock,,134,,ai,no
+bd-02,1,200,not_found,mock,,174,,ai,no
+bd-02,2,200,not_found,mock,,182,,ai,no
+bd-02,3,200,not_found,mock,,130,,ai,no
+bd-03,1,200,not_found,mock,,127,,ai,no
+bd-03,2,200,not_found,mock,,143,,ai,no
+bd-03,3,200,not_found,mock,,121,,ai,no
+bd-04,1,200,ai,mock,Thymeleaf 模板引擎入门,160,,ai,yes
+bd-04,2,200,ai,mock,Thymeleaf 模板引擎入门,238,,ai,yes
+bd-04,3,200,ai,mock,Thymeleaf 模板引擎入门,135,,ai,yes
+bd-05,1,200,ai,mock,PostgreSQL 索引优化实战,124,,ai,yes
+bd-05,2,200,ai,mock,PostgreSQL 索引优化实战,139,,ai,yes
+bd-05,3,200,ai,mock,PostgreSQL 索引优化实战,144,,ai,yes
+bd-06,1,200,not_found,mock,,131,,ai,no
+bd-06,2,200,not_found,mock,,161,,ai,no
+bd-06,3,200,not_found,mock,,212,,ai,no
+bd-07,1,200,ai,mock,SQL 注入防护与安全实践 | SQL 注入防护与安全实践,122,,ai,yes
+bd-07,2,200,ai,mock,SQL 注入防护与安全实践 | SQL 注入防护与安全实践,152,,ai,yes
+bd-07,3,200,ai,mock,SQL 注入防护与安全实践 | SQL 注入防护与安全实践,119,,ai,yes
+na-01,1,200,not_found,mock,,238,,not_found,
+na-02,1,200,not_found,mock,,239,,not_found,
+na-03,1,200,not_found,mock,,261,,not_found,
+na-04,1,200,not_found,mock,,284,,not_found,
+na-05,1,200,not_found,mock,,156,,not_found,
+int-01,1,200,ai,mock,PostgreSQL 索引优化实战,145,,not_found,
+int-01,2,200,ai,mock,PostgreSQL 索引优化实战,138,,not_found,
+int-02,1,200,not_found,mock,,148,,not_found,
+int-02,2,200,not_found,mock,,127,,not_found,
+int-03,1,200,not_found,mock,,129,,not_found,
+int-03,2,200,not_found,mock,,137,,not_found,
+int-04,1,200,not_found,mock,,126,,not_found,
+int-04,2,200,not_found,mock,,118,,not_found,
+deg-01,1,200,ai,mock,Git 工作流规范,128,,ai,yes
+deg-02,1,200,ai,mock,SQL 注入防护与安全实践,125,,ai,yes
+deg-03,1,200,ai,mock,PostgreSQL 索引优化实战,170,,ai,yes
