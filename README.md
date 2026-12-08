@@ -28,6 +28,7 @@
 ```text
 course-qa-source/
 ├── README.md
+├── 项目说明与成果.md              # 独立的项目说明与成果归档
 ├── requirements.txt                 # 仅故障注入需要 pytest；探测只用标准库
 ├── probe_rag.py                     # 方向一：分类探测
 ├── questions.csv                    # 29 条问题（5 类，47 次运行）
